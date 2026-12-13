@@ -1,0 +1,156 @@
+body{
+    background-color: #070724;
+    color: white;
+    font-family: "League Spartan", sans-serif;
+    background-image: url("./assets/background-stars.svg");
+}
+h1 {
+  font-family: "Antonio", sans-serif;
+  text-transform: uppercase;
+  font-size: 80px;
+  font-weight: 400;
+  margin: 0 0 24px;
+}
+ul {
+  list-style: none;
+}
+button {
+  font-family: inherit;
+  background-color: transparent;
+  color: white;
+  border: 1px solid #838391;
+  text-transform: uppercase;
+  letter-spacing: 2px;  
+  padding: 16px 24px;
+  text-align: left;
+}
+.tabs{
+    display: flex;
+    flex-direction: column
+}
+button span {
+  color: #838391;
+}
+.hero {
+  display: flex;
+  gap: 64px;
+  padding: 0 40px;
+}
+.hero img {
+  width: 450px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.info {
+  width: 350px;
+  flex-shrink: 0;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+}
+
+nav ul {
+  display: flex;
+  gap: 32px;
+  padding: 0;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+p a {
+  color: grey;
+}
+.stats {
+  display: flex;
+  gap: 30px;
+  padding: 0 40px;
+}
+
+.stats dl {
+  flex: 1;
+  border: 1px solid #838391;
+  padding: 20px 24px;
+  margin: 0;
+}
+.stats dd {
+  margin: 0;
+  font-family: "Antonio", sans-serif;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+.stats dt {
+  font-size: 12px;
+  color: grey; 
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.stats {
+  margin-top: 40px;
+  padding: 0 40px;
+}
+.site-name{
+    font-family: "Antonio", sans-serif;
+    font-size: 28px;
+    text-transform: uppercase;
+}
+nav a:hover {
+  color: grey;
+}
+
+button:hover {
+  background-color: #38384F;
+}
+button:first-child {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+:root {
+  --accent: #419EBB;
+}
+
+body.venus {
+  --accent: #EDA249;
+}
+body.earth { --accent: #6D2ED5; }
+body.mars { --accent: #D83A34; }
+body.jupiter { --accent: #D1503D; }
+body.saturn { --accent: #B87D43; }
+body.uranus { --accent: #1EC1A2; }
+body.neptune { --accent: #2D68F0; }
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+}
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    gap: 16px;
+  }
+  nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .hero {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero img {
+  align-self: center;
+}
+  .stats {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
