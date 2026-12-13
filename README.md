@@ -98,7 +98,7 @@ I used Claude as a coding mentor throughout the project.
 
 ## Author
 
-- GitHub - [@Ali12Taghiyev](https://github.com/your-username)
+- GitHub - [@Ali12Taghiyev](https://github.com/Ali12Taghiyev)
 
 ## Acknowledgments
 
