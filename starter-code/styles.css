@@ -128,11 +128,6 @@ body.uranus { --accent: #1EC1A2; }
 body.neptune { --accent: #2D68F0; }
 
 @media (max-width: 768px) {
-  .hero {
-    flex-direction: column;
-  }
-}
-@media (max-width: 768px) {
   header {
     flex-direction: column;
     gap: 16px;
