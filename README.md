@@ -14,7 +14,6 @@ This is a solution to the [Planets fact site challenge on Frontend Mentor](https
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
-  - [AI Collaboration](#ai-collaboration)
 - [Author](#author)
 - [Acknowledgments](#acknowledgments)
 
@@ -88,14 +87,6 @@ button:first-child {
 - [Google Fonts](https://fonts.google.com) - Where I got Antonio and League Spartan.
 - [Netlify Drop](https://app.netlify.com/drop) - Hosted the site with no Git needed.
 
-### AI Collaboration
-
-I used Claude as a coding mentor throughout the project.
-
-- **How I used it:** It explained concepts, gave hints, and reviewed my code and screenshots. I wrote the HTML structure and most of the CSS myself, with guidance. For repetitive work, like copying the finished layout into the other seven planet pages, it wrote the HTML for me.
-- **What worked well:** Quick debugging from screenshots, and breaking the project into small steps.
-- **What didn't:** It was sometimes wrong. For example, it first blamed the font loading and later the CSS for size differences that turned out to be browser zoom, and some color values it suggested were approximations I had to check.
-
 ## Author
 
 - GitHub - [@Ali12Taghiyev](https://github.com/Ali12Taghiyev)
@@ -103,4 +94,3 @@ I used Claude as a coding mentor throughout the project.
 ## Acknowledgments
 
 - Thanks to Frontend Mentor for the design and the challenge.
-- Thanks to Claude for patient mentoring.
